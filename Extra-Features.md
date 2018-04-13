@@ -19,9 +19,11 @@
 ##### Web
 
 * _Adding a Tree_
-
+     
+     This feature allows a user to add a tree to a specified coordinate.
 * _Removing a Tree_
 
+     This feature allows a scientist to remove a tree from the map, essentially cutting it down even though it is still stored in the database.
 ***
 
 ### Login
