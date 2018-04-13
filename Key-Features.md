@@ -4,47 +4,49 @@
 
 ### **Listing Trees**
 
-* _List All Trees (Except those that have been cut down)_
+* #### _List All Trees_
 
-* _List Trees In Area_
+     
 
-* _List Trees In Municipality_
+* #### _List Trees In Area_
 
-* _List Trees of a Certain Species_
+* #### _List Trees In Municipality_
 
-* _List Trees Belonging to a Specific Resident_
+* #### _List Trees of a Certain Species_
+
+* #### _List Trees Belonging to a Specific Resident_
 
 ***
 
 ### **Marking Trees & Changing Their Status**
 
-* _Mark Tree as Healthy_
+* #### _Mark Tree as Healthy_
 
-* _Mark Tree as Diseased_
+* #### _Mark Tree as Diseased_
 
-* _Mark Tree for Cut Down_
+* #### _Mark Tree for Cut Down_
 
-* _Mark Tree as Cut Down_ 
+* #### _Mark Tree as Cut Down_ 
 
 ***
 
 ### **Forecasting**
 
-* _Calculate Biodiversity Index_
+* #### _Calculate Biodiversity Index_
 
-* _Calculate Carbon Sequestration_ 
+* #### _Calculate Carbon Sequestration_ 
 
-* _Monthly Quantity of Water Needed by Trees to Grow_
+* #### _Monthly Quantity of Water Needed by Trees to Grow_
 
-* _Adding Trees to Forecast_
+* #### _Adding Trees to Forecast_
 
-* _Removing Trees from Forecast_
+* #### _Removing Trees from Forecast_
 
 ***
 
 ### **Surveys**
 
-* _Adding a Survey_
+* #### _Adding a Survey_
 
 ***
 
