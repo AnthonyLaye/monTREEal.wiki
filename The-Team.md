@@ -1,4 +1,3 @@
-## Meet the team!
 * Marine Huynh
 * Erion Hysa 
 * Iliana Katinakis 
@@ -8,6 +7,13 @@
 *** 
 
 ## Main Responsibilities & Leadership Roles
+
+* Marine Huynh: Backend, Documentation
+* Erion Hysa: Testing, Backend
+* Iliana Katinakis: Backend, Documentation
+* Anthony Laye: Backend, Android & Web Frontends
+* Wenzong Xia: Web Frontend
+
 
 ***
 
