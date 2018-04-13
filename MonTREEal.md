@@ -4,7 +4,8 @@
 A Tree Planning Environment for the city of Montreal.
 
 ## Project Description
-fjkslkfp
+
+
 
 ***
 
@@ -16,7 +17,7 @@ fjkslkfp
 
 ***
 
-#### Do we want to make the repository public or private?
+###### Note: We wish to make our repository public. 
 
 
 
