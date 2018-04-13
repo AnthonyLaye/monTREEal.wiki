@@ -6,7 +6,7 @@
 
 * #### _List All Trees_
 
-     
+     This feature allows the user to get a list of all of the planted trees in the data base
 
 * #### _List Trees In Area_
 
