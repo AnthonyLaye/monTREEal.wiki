@@ -7,10 +7,13 @@
 ##### Android
 
 * _Two Taps to Add a Tree_
+
      When the map is tapped twice there is the window to plant a tree that pops up. When filled and confirmed, the tree is added to the exact location specified. The location needs to be tapped, the user then waits a second to tap again before the window is displayed.
 * _Refresh_
+
      This feature refreshes the map and updates it with all the trees that were planted/cutdown that were not there before
 * _Mark Tree for Cut Down_
+
      This feature allows a citizen/scientist to change the status of a tree to marked for cutdown for later surveying by a scientist.
 
 ##### Web
