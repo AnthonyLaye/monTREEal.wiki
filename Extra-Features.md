@@ -4,6 +4,7 @@
 
 ### **Google Maps API**
 
+The google map API has been implemented in Web and Android to allow the user to see the trees, and allow some features to interact with the map directly.
 ##### Android
 
 * _Two Taps to Add a Tree_
