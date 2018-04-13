@@ -17,7 +17,7 @@ A Tree Planning Environment for the city of Montreal.
 
 ***
 
-###### Note: We wish to make our repository public. 
+#### Note: We wish to make our repository public. 
 
 
 
