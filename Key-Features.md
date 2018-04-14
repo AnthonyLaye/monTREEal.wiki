@@ -4,7 +4,7 @@
 
 * #### _List All Trees_
 
-     This feature allows the user to get a list of all of the planted trees in the data base. This excludes all trees that have already been cut down. Below is a screenshot of list all trees in action. 
+     This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, and location. This excludes all trees that have already been cut down.
 
 * #### _List Trees In Area_
      
@@ -12,15 +12,15 @@
 
 * #### _List Trees In Municipality_
 
-     
+     Similar to the previous features, listing trees in a municipality allows the users to get a list of all the planted trees that are within the same municipality. The list also specifies the various attributes of the trees, such as their species, ids, date planted, height, diameter, and location. The desired municipality can be selected by the user. Likewise, trees that have been cut down will not appear in this list. 
 
 * #### _List Trees of a Certain Species_
 
-     
+     Just as listing all trees in a municipality, list trees of a certain species displays a list of all of the planted trees of the same species, as well as their ids, municipality, height, diameter, and location.
 
 * #### _List Trees Belonging to a Specific Resident_
 
-     
+     Lastly, this feature 
 
 ***
 
