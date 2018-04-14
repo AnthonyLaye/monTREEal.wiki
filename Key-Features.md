@@ -52,13 +52,23 @@
 
 * #### _Calculate Biodiversity Index_
 
+     This feature takes a coordinate point (longitude and latitude) and a radius. This then creates a circular area around the coordinate point which takes all the trees in the area. Afterwards the number of different tree species is divided by the total number of trees in the area which is outputted as a percentage and this is the Biodiversity Index.
+
 * #### _Calculate Carbon Sequestration_ 
+
+     A coordinate point is chosen with the longitude and latitude along with a radius. This then creates a circular area around the coordinate point which calculates the CO2 absorbed by the trees in the area. This comes down to the diameter, height and density of the trees which comes from a density.xml file that scientists have create with averages gotten from studies from similar types of trees in the past years. Refer to the reference page for more information.
 
 * #### _Monthly Quantity of Water Needed by Trees to Grow_
 
+     This feature takes a coordinate point (longitude and latitude) and a radius as inputs. This then creates a circular area around the point which calculates the amount of water the trees in the area require monthly so they grow healthily. The diameter of the trees is required to calculate the monthly quantity.
+
 * #### _Adding Trees to Forecast_
 
+     A new menu is created where the list of current trees is duplicated, afterwards the user can add new trees which would not affect the actual list, but would only be added in the forecast mode so calculations can be made.
+
 * #### _Removing Trees from Forecast_
+
+     In forecasting mode the existing trees are in a list that trees could be removed  and so the sustainability attributes could be calculated, but removing the trees in forecast mode would not affect the actual tree list in the application.
 
 ***
 
