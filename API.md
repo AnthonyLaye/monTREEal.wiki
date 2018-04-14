@@ -1,1 +1,2 @@
-This is
+An API, which stands for Application Programming Interface, is provided in this Wiki page as a resource file. This API contains a list of methods that were used for the actual calculations and retrieving information that we needed from our data system. The methods used as clearly describes and have the specified inputs and outputs data type required. 
+Thus, all the necessary building blocks to reconstruct this application are present in this folder for programmers to use it.
