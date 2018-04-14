@@ -6,4 +6,7 @@
 * [Setup](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Setup)
      * [API](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/API)
 * [The Team](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/The-Team)
+     * [Roles & Responsibilities](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Roles-&-Responsibilities)
+     * [Project Iterations & Progress](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Project-Iterations-&-Progress)
+     * [Work Hours](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Work-Hours)
 * [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References)
