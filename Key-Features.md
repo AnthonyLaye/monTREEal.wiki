@@ -32,11 +32,19 @@
 
 * #### _Mark Tree as Healthy_
 
+	This method allows the status of a tree to be changed to healthy from what it was originally. A tree can be marked as Healthy only if it is marked for Cut Down or marked as Diseased previously.
+
 * #### _Mark Tree as Diseased_
+
+	A scientist can mark a Tree as Diseased if its status is initially Healthy or if a user has marked the tree for CutDown. 
 
 * #### _Mark Tree for Cut Down_
 
+	A user can mark a healthy tree he deems suspect as marked for Cut Down so it can later be surveyed by a scientist to confirm the user’s doubts.
+
 * #### _Mark Tree as Cut Down_ 
+
+	A tree is marked as Cut Down after it has been cut by the municipality after the surveying of the scientist who would have left the status of the tree as Diseased or marked for Cut Down.
 
 ***
 
