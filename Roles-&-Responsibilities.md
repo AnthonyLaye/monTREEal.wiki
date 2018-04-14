@@ -1,3 +1,6 @@
+![](https://files.slack.com/files-pri/T934JLLTD-FA00YH8RW/montreeal_cropped.png)
+# Roles & Responsibilities
+
 ### Marine Huynh
 * **Role:** Backend, Documentation
 * **Responsibilities:** 
