@@ -20,7 +20,8 @@ The google map API has been implemented in Web and Android to allow the user to 
      This feature allows a citizen/scientist to change the status of a tree to marked for cutdown for later surveying by a scientist.
 
 
-     Note: User must back out of map screen and refresh the map to view any changes in the Info Window.
+**Note:** User must back out of map screen and refresh the map to view any changes in the Info Window.
+
 ##### Web
 
 * _Adding a Tree_
