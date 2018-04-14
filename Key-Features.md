@@ -4,11 +4,11 @@
 
 * #### _Planting a Tree_
 
-     Planting a tree is a vital feature in the MonTREEal app. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, longitude, latitude, municipality, and the tree owner's name must be specified. 
+     Since scientists are often on the move, we decided to implement planting a tree on only the android application. Planting a tree is a vital feature in the MonTREEal app. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user clicked on the map.
 
 * #### _List All Trees_
 
-     This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, and location. This excludes all trees that have already been cut down.
+     This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, location and health status. This excludes all trees that have already been cut down.
 
 * #### _List Trees In Area_
      
@@ -40,11 +40,11 @@
 
 * #### _Mark Tree for Cut Down_
 
-	A user can mark a healthy tree he deems suspect as marked for Cut Down so it can later be surveyed by a scientist to confirm the user’s doubts.
+	A user can mark a healthy tree he deems suspect as "Marked for Cut Down" so it can later be surveyed by a scientist to confirm the user’s doubts.
 
 * #### _Mark Tree as Cut Down_ 
 
-	A tree is marked as Cut Down after it has been cut by the municipality after the surveying of the scientist who would have left the status of the tree as Diseased or marked for Cut Down.
+	A tree is marked as "Cut Down" after it has been cut by the municipality after the surveying of the scientist who would have left the status of the tree as Diseased or marked for Cut Down.
 
 ***
 
@@ -64,7 +64,7 @@
 
 * #### _Adding Trees to Forecast_
 
-     A new menu is created where the list of current trees is duplicated, afterwards the user can add new trees which would not affect the actual list, but would only be added in the forecast mode so calculations can be made.
+     A new menu is created where the list of current trees is duplicated, afterwards the user can add and remove new trees which would not affect the actual list, but would only be added in the forecast mode so calculations can be made.
 
 * #### _Removing Trees from Forecast_
 
