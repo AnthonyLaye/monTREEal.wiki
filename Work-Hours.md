@@ -1,3 +1,9 @@
+![](https://files.slack.com/files-pri/T934JLLTD-FA00YH8RW/montreeal_cropped.png)
+# Work Hours
+
+Below are the hours that each of us put into this project, separated by each deliverable. Each deliverable spanned approximately 1.5 to 2 weeks.
+
+
 
 |                  | **Deliverable 1** | **Deliverable 2** | **Deliverable 3** | **Deliverable 4** | **Deliverable 5** | **Deliverable 6** |
 | :---- | :----: | :----: | :----: | :----: | :----: | :----: |
