@@ -2,9 +2,7 @@
 
 ## **Key Features**
 
-* #### _Planting a Tree_
-
-     Since scientists are often on the move, we decided to implement planting a tree on only the android application. Planting a tree is a vital feature in the MonTREEal app. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user clicked on the map.
+### **Listing Trees**
 
 * #### _List All Trees_
 
@@ -25,6 +23,14 @@
 * #### _List Trees Belonging to a Specific Resident_
 
      Lastly, this feature will list all of the trees belonging to a specified resident. By specifying the tree owner that they are looking for, the user will receive a list of all trees belonging to the residents of the same name. 
+
+***
+
+### **Adding Trees**
+
+* #### _Planting a Tree_
+
+     Since scientists are often on the move, we decided to implement planting a tree on only the android application. Planting a tree is a vital feature in the MonTREEal app. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user clicked on the map.
 
 ***
 
