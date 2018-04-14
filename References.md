@@ -1,4 +1,5 @@
-#### **References**
+![](https://files.slack.com/files-pri/T934JLLTD-FA00YH8RW/montreeal_cropped.png)
+# References
 
 1.	J.S. Gonzalez. “Wood Density of Canadian Tree Species.” Energy from the forest ENFOR: Forestry Canada. pp.14-84. URL: http://cfs.nrcan.gc.ca/pubwarehouse/pdfs/11744.pdf [Feb 16, 2018.]
 
