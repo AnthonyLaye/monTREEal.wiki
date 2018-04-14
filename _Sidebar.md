@@ -5,3 +5,4 @@
      * [Extra Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Extra-Features)
 * [Setup](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Setup)
 * [The Team](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/The-Team)
+* [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References)
