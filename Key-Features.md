@@ -2,6 +2,10 @@
 
 ## **Key Features**
 
+* #### _Planting a Tree_
+
+     Planting a tree is a vital feature in the MonTREEal app. A user can specify that a tree has been planted at a given location. First, the tree species, longitude, latitude, municipality, and the tree owner's name must be specified. 
+
 * #### _List All Trees_
 
      This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, and location. This excludes all trees that have already been cut down.
@@ -16,7 +20,7 @@
 
 * #### _List Trees of a Certain Species_
 
-     Just as listing all trees in a municipality, list trees of a certain species displays a list of all of the planted trees of the same species, as well as their ids, municipality, height, diameter, and location.
+     Just as listing all trees in a municipality, list trees of a certain species displays a list of all of the planted trees of the same species, as well as their ids, municipality, height, diameter, and location. The species can be specified 
 
 * #### _List Trees Belonging to a Specific Resident_
 
