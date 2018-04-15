@@ -56,19 +56,21 @@
 
 ### **Forecasting**
 
-Please refer to the [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References) page for the studies and sources that have been used to calculate the sustainability attributes described below.
+In order to portray and project oneself into the future, the forecasting of the trees in the region of Montreal can be done by estimating how certain sustainability attributes will affect our land. These sustainability attributes such as the biodiversity index, the carbon sequestration and the monthly quantity of water needed by trees will be calculated by our system. Thus, one can find these information on a specified region in the city of Montreal. Any user will be able to select a point on a map by specifying its coordinates for its longitude and latitude, as well as a radius to determine how much coverage does the region include. By specifying this area, the sustainability attributes will be calculated depending on the region.
+
+For more depth and insight on the sources of these calculations, please refer to the [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References) page for the studies and sources that have been used to calculate the sustainability attributes described below.
 
 * #### _Calculate Biodiversity Index_
 
-     This feature takes a coordinate point (longitude and latitude) and a radius. This then creates a circular area around the coordinate point, and find all trees within this area. Afterwards, the number of different tree species is found and divided by the total number of trees within this area. The result of this calculation is the Biodiversity Index, and is outputted as a percentage.
+     The biodiversity index takes the number of different tree species found in the region and divides it by the total number of trees within this area. The result of this calculation is the Biodiversity Index, and is outputted as a decimal value between 0 and 1. The diversity in species increases as the number is high. Thus, a greater number is a better for our society.
 
 * #### _Calculate Carbon Sequestration_ 
 
-     A coordinate point is chosen with the longitude and latitude, along with a radius. This then creates a circular area around the coordinate point and finds all trees in the specified area. Next, the CO2 absorbed by the trees in the area is calculated. This quantity is taken from diameter, height and density measurements that are specific to each tree species. All of this data is held in an xml file (Density.xml). The averages in this file come from scientific studies based on similar types of trees over the last few years. 
+     Another feature of this system  is the calculation of how much Carbon dioxide (C02) is absorbed by the trees in the area selected. This quantity depends on the diameter, the height and the density measurements that are specific to each tree species. The data containing all the possible tree species that can grow on the land of Canada is stored in the system. Each tree species has a density which has been averaged but collecting data from scientific studies based on similar types of trees over the last few years. For more depth, please refer to reference [1].
 
 * #### _Monthly Quantity of Water Needed by Trees to Grow_
 
-     This feature takes a coordinate point (longitude and latitude) and a radius as inputs. Similar to the previous sustainability attributes, this returns a list of all the trees in the area around the specified coordinate point. The method then calculates the amount of water the trees in the area require monthly to grow healthily. The diameter of the trees is required to calculate the monthly quantity.
+     Similar to the previous sustainability attributes, this feature is done on a collection of trees located in an area specified by the user. then, it calculates the amount of water the trees in the area require monthly to grow healthily. By knowing that depending on the diameter of the trees, the amount of water needed will grow linearly. 
 
 * #### _Adding Trees to Forecast_
 
