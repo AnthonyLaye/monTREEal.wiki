@@ -78,7 +78,7 @@ For more depth and insight on these calculations, please refer to the [Reference
 
      In forecasting mode, a new menu is created where the list of current trees is duplicated. Using this new list, the user can add one or many trees. These new additions do not affect the official list of trees, since they are only projections of how our land would look like in few years. Once the user has added the trees that they would like, the sustainability attributes can be recalculated to include the new additions. 
  
-     It is important to note that depending on the sustainability attribute, the user may be asked to input different parameters to add trees. Biodiversity index depends solely on the tree species, which is why that is the only required field. Carbon Sequestration requires the species, height and diameter. The water needed calculation requires on diameter.
+     It is important to note that depending on the sustainability attribute, the user may be asked to input different parameters to add trees. Biodiversity index depends solely on the tree species, which is why that is the only required field. Carbon Sequestration requires the species, height and diameter. The water needed calculation requires only a diameter.
 
 
 * #### _Removing Trees from Forecast_
