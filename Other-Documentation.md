@@ -10,7 +10,7 @@ Here is the link to check it out:
 
 # Meeting Log
 
-All of our team meetings have also been documented and maintained on a Google Doc. 
+All of our team meetings have been planned through the use of the communication tool Slack and all the meetings have also been documented and maintained on a Google Doc. 
 Here is the link: [Meeting Log](https://docs.google.com/document/d/1yVCClnN_4TmIPXVaBLInEY5e5orP_OJdA6AcigTGRIU/edit?usp=sharing)
 
 ***
