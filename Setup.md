@@ -4,6 +4,7 @@
 
 1. Connect to McGill network (on site, or VPN)
 2. Navigate to http://ecse321-13.ece.mcgill.ca:8087/#/login
+3. Login, or navigate to the register page to create an account
 
 ***
 
@@ -13,6 +14,11 @@
 2. Open Android Studio and import project
 3. Plug in real android device to computer
 4. Run application onto device
+
+   ** OR **
+
+1. Download .apk file from main directory in github folder
+2. Open the file on Android device to install
 
 ***
 
