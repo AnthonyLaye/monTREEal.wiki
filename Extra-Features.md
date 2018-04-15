@@ -9,9 +9,13 @@ The google map API has been implemented in Web and Android to allow the user to 
 
 ##### Android
 
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA70BLF7V/screenshot_20180415-110608.jpg" width="400">
+
 * _Two Taps to Add a Tree_
 
      When the map is tapped twice, with a small delay between each tap, there is the window to plant a tree that pops up. When filled and confirmed, the tree is added to the exact location that was specified by the users' taps. 
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA805RUH4/screenshot_20180415-110921.jpg" width="400">
 
 * _Refresh_
 
@@ -19,9 +23,13 @@ The google map API has been implemented in Web and Android to allow the user to 
 
      **Note:** The user must back out of map screen and refresh the map to view any changes in the Info Window.
 
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA84SLMK9/screenshot_20180415-110943.jpg" width="400">
+
 * _Mark Tree for Cut Down_
 
      This feature allows a citizen or a scientist to change the status of a tree to be marked for cut down for later surveying by a scientist.
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA77BEPT7/screenshot_20180415-111042.jpg" width="400">
 
 ##### Web
 
