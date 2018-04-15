@@ -1,0 +1,35 @@
+![](https://files.slack.com/files-pri/T934JLLTD-FA00YH8RW/montreeal_cropped.png)
+
+# Project Iterations & Progress
+
+The Project Iteration and the Progress of the project have been maintained on a Google Doc that was shared among team members. 
+Here is the link to check it out:
+[Progress Report](https://docs.google.com/document/d/1zXbw98MbYy_NXy4SDE8iyqQoi7xiq7Z4YhOdJEMCSSM/edit?usp=sharing)
+
+*** 
+
+# Meeting Log
+
+All of our team meetings have also been documented and maintained on a Google Doc. 
+Here is the link: [Meeting Log](https://docs.google.com/document/d/1yVCClnN_4TmIPXVaBLInEY5e5orP_OJdA6AcigTGRIU/edit?usp=sharing)
+
+***
+
+# Work Plan
+
+The Work Plan document indicated which requirement was addressed, and for which deliverable, as well as indicated the effort (hours) put in to accomplishing the task. 
+Here is the link: [Work Plan](https://docs.google.com/document/d/1jwbe-EFiyG3RMDG3EGRYB30j1JF8_O12FP9Vh-p9m48/edit?usp=sharing)
+
+***
+
+# Work Hours
+
+Below are the hours that each of us put into this project, separated by each deliverable. Each deliverable spanned approximately 1.5 to 2 weeks.
+
+|                  | **Deliverable 1** | **Deliverable 2** | **Deliverable 3** | **Deliverable 4** | **Deliverable 5** | **Deliverable 6** |
+| :---- | :----: | :----: | :----: | :----: | :----: | :----: |
+| **Marine Huynh**     |       6       |       18      |      20       |      20       |      14       |               |
+| **Erion Hysa**       |       6       |       15      |      19       |      13       |               |               |
+| **Iliana Katinakis** |       6       |       19      |      20       |      13       |      11       |               |
+| **Anthony Laye**     |       6       |      15.5     |      19       |      15       |               |               |
+| **Wenzong Xia**      |       6       |       14      |      18       |      16       |               |               |
