@@ -26,9 +26,11 @@
      * Ensuring that the documentation is complete, cohesive, and well formatted in time for the deliverable
 
 ### Anthony Laye
-* **Role:** Backend, Android & Web Frontends
+* **Role:** Linking backend with created Android & Web Frontends
 * **Responsibilities:** 
-     * here 
+     * Android frontend and link to backend methods
+     * Forecasting web page and link to backend methods
+     * Link login and register pages to backend
 
 ### Wenzong Xia
 * **Role:** Web Frontend & Backend, Server
