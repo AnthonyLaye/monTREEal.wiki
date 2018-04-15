@@ -74,7 +74,7 @@ For more depth and insight on these calculations, please refer to the [Reference
 
 * #### _Adding Trees to Forecast_
 
-     A new menu is created where the list of current trees is duplicated. Using this new list, the user can add one or many trees. These new additions do not affect the official list of trees, since they are only projections of how our land would look like in few years. Once the user has added the trees that they would like, the sustainability attributes can be recalculated to include the new additions. 
+     In forecasting mode, a new menu is created where the list of current trees is duplicated. Using this new list, the user can add one or many trees. These new additions do not affect the official list of trees, since they are only projections of how our land would look like in few years. Once the user has added the trees that they would like, the sustainability attributes can be recalculated to include the new additions. 
 
 * #### _Removing Trees from Forecast_
 
