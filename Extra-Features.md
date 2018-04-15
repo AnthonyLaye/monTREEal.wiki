@@ -5,22 +5,23 @@
 ### **Google Maps API**
 
 The google map API has been implemented in Web and Android to allow the user to see the trees, and allow some features to interact with the map directly.
+
+
 ##### Android
 
 * _Two Taps to Add a Tree_
 
-     When the map is tapped twice, with a small delay between each tap, there is the window to plant a tree that pops up. When filled and confirmed, the tree is added to the exact location specified by the taps. 
+     When the map is tapped twice, with a small delay between each tap, there is the window to plant a tree that pops up. When filled and confirmed, the tree is added to the exact location that was specified by the users' taps. 
 
 * _Refresh_
 
-     This feature refreshes the map and updates it with all the trees that were planted/cutdown that were not there before
+     This feature refreshes the map and updates it with all the trees that were planted or cut down that were not there before.
+
+     **Note:** The user must back out of map screen and refresh the map to view any changes in the Info Window.
 
 * _Mark Tree for Cut Down_
 
-     This feature allows a citizen/scientist to change the status of a tree to marked for cutdown for later surveying by a scientist.
-
-
-**Note:** The user must back out of map screen and refresh the map to view any changes in the Info Window.
+     This feature allows a citizen or a scientist to change the status of a tree to be marked for cut down for later surveying by a scientist.
 
 ##### Web
 
@@ -35,5 +36,13 @@ The google map API has been implemented in Web and Android to allow the user to 
 ***
 
 ### Login
+
+* _Logging In_
+
+     blahblah
+
+* _Registering_
+
+     blahblah
 
 ***
