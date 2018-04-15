@@ -59,6 +59,6 @@ Every time, someone will want to enter the application, the person will have to 
 
 #### Jenkins on Slack
 
-For our own usability, we connected Jenkins builds to our slack project, such that we receive notifications when a build is in progress, has completed, or has failed. 
+At the beginning of our project we mentioned the use of Slack. Slack is a useful tool for communication but it can even be more powerful then that. For our own usability, we connected Jenkins builds to our slack project, such that we receive notifications when a build is in progress, has been completed, or has failed. Thus, continuous updates and tracking on the project can be done. 
 
 ***
