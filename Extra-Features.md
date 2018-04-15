@@ -47,13 +47,13 @@ The google map API has been implemented in Web and Android to allow the user to 
 
 ### Login
 
-* _Logging In_
-
-     blahblah
-
 * _Registering_
 
-     blahblah 
+In order to access the application any user needs to register in the system, the first time they want to use it. The registration requires some simple entries as the Name of the person, she/he email address, a personal password that will be kept in private and a selection between being a Resident or a Scientist. Once this has been completed, the user will then be able to navigate on the MontREEal application.
+
+* _Logging In_
+
+Every time, someone will want to enter the application, the person will have to login at the login page that will show up and ask the user some requirement specifications. The user will have to log into its account by entering its email address as well as its secret password. Depending on the how the user has previously registered, as a Resident or as a Scientist, the user will have different access according to it. The main page will then appear and the person will be able to use the application freely.
 
 *** 
 
