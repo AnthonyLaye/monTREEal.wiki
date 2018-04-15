@@ -21,7 +21,7 @@ The google map API has been implemented in Web and Android to allow the user to 
 
      This feature refreshes the map and updates it with all the trees that were planted or cut down that were not there before.
 
-     **Note:** The user must back out of map screen and refresh the map to view any changes in the Info Window.
+     **Note:** The user must back out of map page, reload it, and refresh the map to view any changes in the Info Window.
 
 <img src="https://files.slack.com/files-pri/T934JLLTD-FA84SLMK9/screenshot_20180415-110943.jpg" width="400">
 
@@ -29,7 +29,7 @@ The google map API has been implemented in Web and Android to allow the user to 
 
      This feature allows a citizen or a scientist to change the status of a tree to be marked for cut down for later surveying by a scientist.
 
-     **Note:** The user must back out of map screen and refresh the map to view any changes in the Info Window.
+     **Note:** The user must back out of map page, reload it, and refresh the map to view any changes in the Info Window.
 
 <img src="https://files.slack.com/files-pri/T934JLLTD-FA77BEPT7/screenshot_20180415-111042.jpg" width="400">
 
