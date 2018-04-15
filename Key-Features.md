@@ -36,7 +36,7 @@
 
 ### **Marking Trees & Changing Their Status**
 
-*Note: All of these methods can be performed by completing a new survey on a tree. See the *Survey* section for more information.
+*Note*: All of these methods can be performed by completing a new survey on a tree. See the *Survey* section for more information.
 
 * #### _Mark Tree as Healthy_
 
@@ -91,7 +91,7 @@ It is important to note that trees can be added and removed within the same fore
 * #### _Adding a Survey_
 
     TreePLE allows scientists to conduct surveys on existing trees. On the main dashboard page, authorized users can modify the height, diameter and status of a tree. The method automatically creates a survey with the current date's timestamp. In the future, scientists will be able to view all surveys for particular trees. 
-    As explained earlier, this feature allows scientists to mark trees as: "Healthy", "Diseased", "MarkedForCutDown" and "CutDown".
+    As explained earlier, this feature allows scientists to mark trees as: *Healthy*, *Diseased*, *MarkedForCutDown* and *CutDown*.
 
 
 ***
