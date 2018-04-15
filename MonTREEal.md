@@ -24,7 +24,9 @@ While these are only some features, many more can be added in future iterations 
 
 * **Course:** ECSE 321: Introduction to Software Engineering (Winter 2018) 
 * **University:** McGill University
-* **Professor:** Daniel Varro
+* **Professor:** Daniel Varró
+* **Teaching Assistant:** Márton Búr
+* **Mentor:** Camilo Garcia La Rotta
 
 ***
 
