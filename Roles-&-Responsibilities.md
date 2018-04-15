@@ -14,7 +14,7 @@
 ### Erion Hysa
 * **Role:** Testing, Backend
 * **Responsibilities:** 
-     * 
+     * here
 
 ### Iliana Katinakis
 * **Role:** Backend, Documentation
@@ -28,9 +28,9 @@
 ### Anthony Laye
 * **Role:** Backend, Android & Web Frontends
 * **Responsibilities:** 
-     * 
+     * here 
 
 ### Wenzong Xia
 * **Role:** Web Frontend & Backend, Server
 * **Responsibilities:**
-     * 
+     * here
