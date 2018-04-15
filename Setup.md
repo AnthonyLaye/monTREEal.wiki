@@ -17,8 +17,7 @@
 
    ** OR **
 
-  1. Download .apk file from main directory in github folder
-  2. Open the file on Android device to install
+Download .apk file from main directory in github folder and open the file on Android device to install
 
 ***
 
