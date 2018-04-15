@@ -17,7 +17,7 @@
 
    ** OR **
 
-  Download .apk file from main directory in *Android APK* github folder and open the file on Android device to install
+  Download *app-debug.apk* file from *Android APK* github folder and open the file on Android device to install
 
 ***
 
