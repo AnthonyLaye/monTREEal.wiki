@@ -33,3 +33,12 @@ Below are the hours that each of us put into this project, separated by each del
 | **Iliana Katinakis** |       6       |       19      |      20       |      13       |      11       |               |
 | **Anthony Laye**     |       6       |      15.5     |      19       |      15       |               |               |
 | **Wenzong Xia**      |       6       |       14      |      18       |      16       |               |               |
+
+***
+
+# Documentation for Previous Deliverables
+
+[Requirements Document](https://docs.google.com/document/d/1PxZBudklJIH_e1MmDKdW8tlzWSz_-dNz7PYBo3csepE/edit?usp=sharing)
+[Architecture & Design Specification](https://docs.google.com/document/d/1YGmSYMCly5s7g7Mhkb24rIgmJkESoztHq8_R1xi6JbE/edit?usp=sharing)
+[Quality Assurance](https://docs.google.com/document/d/1GyUIw6lD2LJQd6IFlRqDe_6BLnMm2OfOinOv41xgSdU/edit?usp=sharing)
+[Release Pipeline](https://docs.google.com/document/d/1CRG19te3Y0_UGwjfpDqz8LbDzcwnygWWP3bwN0qEZBw/edit?usp=sharing)
