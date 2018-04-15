@@ -32,25 +32,21 @@
 
      Planting a tree is a vital feature in the MonTREEal app. Since scientists are often on the move, however, we decided to implement planting a tree on only the Android application. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user has tapped on the map.
 
-<img src="https://files.slack.com/files-pri/T934JLLTD-FA805RUH4/screenshot_20180415-110921.jpg" width="500">
-
 ***
 
 ### **Marking Trees & Changing Their Status**
 
 * #### _Mark Tree as Healthy_
 
-	This method allows the status of a tree to be changed to healthy from what it was originally. A tree can be marked as Healthy only if it is currently marked for cut down or marked as diseased. 
+	This method allows the status of a tree to be changed to healthy from what it was originally. A tree can be marked as Healthy only if it is currently marked for cut down or marked as diseased. This decision is kept in the Web frontend, so that only scientists can make the decision that a tree's status has changed.
 
 * #### _Mark Tree as Diseased_
 
-	A resident or scientist can request to mark a tree as diseased on the Android app. The scientist, however, has the power to accept or veto this decision and officially change a tree's status. A tree may only be marked as diseased if it was previously healthy, or marked for cut down.
+	Only a scientist can request to mark a tree as diseased, and as such, this functionality has been kept solely on the Web frontend. A tree may only be marked as diseased if it was previously healthy, or marked for cut down.
 
 * #### _Mark Tree for Cut Down_
 
 	A user can mark a healthy or diseased tree that they believe must be cut down. Similar to marking trees as diseased, marking a tree for cut down can only be completed by scientists on a tree that was previously marked either as healthy or as diseased.
-
-<img src="https://files.slack.com/files-pri/T934JLLTD-FA77BEPT7/screenshot_20180415-111042.jpg" width="500">
 
 * #### _Mark Tree as Cut Down_ 
 
@@ -60,21 +56,21 @@
 
 ### **Forecasting**
 
-In order to portray and project oneself into the future, the forecasting of the trees in the region of Montreal can be done by estimating how certain sustainability attributes will affect our land. These sustainability attributes such as the biodiversity index, the carbon sequestration and the monthly quantity of water needed by trees will be calculated by our system. Thus, one can find these information on a specified region in the city of Montreal. Any user will be able to select a point on a map by specifying its coordinates for its longitude and latitude, as well as a radius to determine how much coverage does the region include. By specifying this area, the sustainability attributes will be calculated depending on the region.
+In order to portray and project changes in the environment into the future, the forecasting of the trees in the region of Montreal can be done by estimating how certain sustainability attributes will affect our land. Three sustainability attributes are currently calculated, including biodiversity index, carbon sequestration and the monthly quantity of water needed by trees. In order to do so, a user is able to select a point on a map by specifying its longitude and latitude, as well as a radius to determine the radial coverage of the region that they want included in the calculations. The sustainability attributes will be calculated for the trees within this specified area.
 
-For more depth and insight on the sources of these calculations, please refer to the [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References) page for the studies and sources that have been used to calculate the sustainability attributes described below.
+For more depth and insight on these calculations, please refer to the [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References) page for the studies and sources that have been used to calculate the sustainability attributes described below.
 
 * #### _Calculate Biodiversity Index_
 
-     The biodiversity index takes the number of different tree species found in the region and divides it by the total number of trees within this area. The result of this calculation is the Biodiversity Index, and is outputted as a decimal value between 0 and 1. The diversity in species increases as the number is high. Thus, a greater number is a better for our society.
+     The biodiversity index takes the number of different tree species found in a specified circular area and divides it by the total number of trees within this area. The result of this calculation is the Biodiversity Index, and is outputted as a decimal value between 0 and 1. The diversity in species increases as the variety in tree species grows. Thus, a greater biodiversity index indicates that there is greater species diversity, a desired trait for our society.
 
 * #### _Calculate Carbon Sequestration_ 
 
-     Another feature of this system  is the calculation of how much Carbon dioxide (C02) is absorbed by the trees in the area selected. This quantity depends on the diameter, the height and the density measurements that are specific to each tree species. The data containing all the possible tree species that can grow on the land of Canada is stored in the system. Each tree species has a density which has been averaged but collecting data from scientific studies based on similar types of trees over the last few years. For more depth, please refer to reference [1].
+     Another feature of this system  is the calculation of how much Carbon Dioxide (C02) is absorbed by the trees in a selected area. This quantity depends on the diameter, the height and the density measurements that are specific to each tree species. The data containing all the possible tree species that can grow in Canada is stored in the system. Each tree species has a density which has been averaged based on data collected from scientific studies on similar types of trees over the last few years. For more depth, please refer to references [1] and [2].
 
 * #### _Monthly Quantity of Water Needed by Trees to Grow_
 
-     Similar to the previous sustainability attributes, this feature is done on a collection of trees located in an area specified by the user. then, it calculates the amount of water the trees in the area require monthly to grow healthily. By knowing that depending on the diameter of the trees, the amount of water needed will grow linearly. 
+     Similar to the previous sustainability attributes, this feature collects all of the trees located in an area specified by the user. Then, the system calculates the amount of water the trees in this area require monthly to grow healthily. By knowing that depending on the diameter of the trees, the amount of water needed will grow linearly. For more depth, please refer to reference [3].
 
 * #### _Adding Trees to Forecast_
 
