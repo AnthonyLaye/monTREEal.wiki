@@ -51,6 +51,12 @@ The google map API has been implemented in Web and Android to allow the user to 
 
 * _Registering_
 
-     blahblah
+     blahblah 
+
+*** 
+
+#### Jenkins on Slack
+
+For our own usability, we connected Jenkins builds to our slack project, such that we receive notifications when a build is in progress, has completed, or has failed. 
 
 ***
