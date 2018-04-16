@@ -2,4 +2,4 @@
 
 # **Features**
 
-Along with the features that our TreePLE system was required to have, our MonTREEal app also has some extra features. All of these features are described in the next two pages, and are accompanied by some screenshots to show their visual implementation.
+Along with the features that our TreePLE system was required to have, our MonTREEal app also has some extra features. All of these features are described in the next few pages, and are accompanied by some screenshots to show their visual implementation.
