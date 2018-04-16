@@ -16,7 +16,7 @@ The Web frontend, on the other hand, has been designed for the scientific commun
 
 Each of these features are described in further detail in the [Key Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Key-Features) and [Extra Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Extra-Features) wiki pages.
 
-While these are only some features, many more can be added in future iterations of the project, and can allow for a multitude of users and disciplines to work together and see their affect on the environment we live in. Some of these are described in the [Other Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Other_Features) page.
+While these are only some features, many more can be added in future iterations of the project, and can allow for a multitude of users and disciplines to work together and see their affect on the environment we live in. Some of these are described in the [Other Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Other-Features) page.
 
 ***
 
