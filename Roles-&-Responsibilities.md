@@ -39,4 +39,7 @@
 ### Wenzong Xia
 * **Role:** Web Frontend & Backend, Server
 * **Responsibilities:**
-     * here
+     * Finalized login and register on web
+     * Implemented google maps on web
+     * Main dashboard page on web
+     * Server and jenkins setup
