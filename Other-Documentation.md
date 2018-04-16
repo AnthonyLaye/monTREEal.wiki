@@ -30,7 +30,7 @@ Below are the hours that each of us put into this project, separated by each del
 | :---- | :----: | :----: | :----: | :----: | :----: | :----: |
 | **Marine Huynh**     |       6       |       18      |      20       |      20       |      14       |      35       |
 | **Erion Hysa**       |       6       |       15      |      19       |      13       |               |               |
-| **Iliana Katinakis** |       6       |       19      |      20       |      13       |      11       |      16       |
+| **Iliana Katinakis** |       6       |       19      |      20       |      13       |      12       |      21       |
 | **Anthony Laye**     |       6       |      15.5     |      19       |      15       |               |               |
 | **Wenzong Xia**      |       6       |       14      |      18       |      16       |               |               |
 |Total per Deliverable |      30       |     81.5      |      96       |      77       |               |               |
