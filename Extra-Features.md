@@ -63,4 +63,6 @@ The google map API has been implemented in Web and Android to allow the user to 
 
 At the beginning of our project we mentioned the use of Slack. Slack is a useful tool for communication but it can even be more powerful then that. For our own usability, we connected Jenkins builds to our slack project, such that we receive notifications when a build is in progress, has been completed, or has failed. Thus, continuous updates and tracking on the project can be done. 
 
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA83D0CDC/image.png">
+
 ***
