@@ -13,7 +13,10 @@
 ### Erion Hysa
 * **Role:** Testing, Backend
 * **Responsibilities:** 
-     * here
+     * Overview Backend methods
+     * Writing the initial test with JUnit
+     * Looking over the documentation making sure no mistakes were made
+     * Backend implementation of surveys
 
 ### Iliana Katinakis
 * **Role:** Backend, Documentation
