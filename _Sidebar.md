@@ -3,6 +3,7 @@
 * [Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Features)
      * [Key Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Key-Features)
      * [Extra Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Extra-Features)
+     * [Other Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Other-Features)
 * [Setup](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Setup)
      * [API](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/API)
 * [The Team](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/The-Team)
