@@ -29,7 +29,7 @@ Below are the hours that each of us put into this project, separated by each del
 |                  | **Deliverable 1** | **Deliverable 2** | **Deliverable 3** | **Deliverable 4** | **Deliverable 5** | **Deliverable 6** |
 | :---- | :----: | :----: | :----: | :----: | :----: | :----: |
 | **Marine Huynh**     |       6       |       18      |      20       |      20       |      14       |      35       |
-| **Erion Hysa**       |       6       |       15      |      19       |      13       |               |               |
+| **Erion Hysa**       |       6       |       15      |      19       |      13       |      13       |               |
 | **Iliana Katinakis** |       6       |       19      |      20       |      13       |      12       |      21       |
 | **Anthony Laye**     |       6       |      15.5     |      19       |      15       |               |               |
 | **Wenzong Xia**      |       6       |       14      |      18       |      16       |               |               |
