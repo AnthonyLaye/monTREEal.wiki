@@ -10,7 +10,7 @@
 
 ## Setting up Android
 
-1. Clone git repository from Github
+1. Clone git repository from GitHub
 2. Open Android Studio and import project
 3. Plug in real android device to computer
 4. Run application onto device
