@@ -17,7 +17,7 @@
 
    ** **_OR_** **
 
-  Download *app-debug.apk* file from *Android APK* GitHub folder and open the file on an Android device to install
+  Download *app-debug.apk* file from the *Android APK* GitHub folder and open the file on an Android device to install.
 
 ***
 
