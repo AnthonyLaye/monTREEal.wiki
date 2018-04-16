@@ -55,7 +55,7 @@ The google map API has been implemented in Web and Android to allow the user to 
 
      If someone wants to use the application and they have already registered, they will need to login using the same email address and password that they had registered with. Depending on the how the user has previously registered their role in the system, that is, whether they are a Resident or a Scientist, the user will have different access. The main page will then appear and the person will be able to use the application freely.
 
-<img src="https://ecse321project.slack.com/messages/D949CKLDD/">
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA7A9PX3P/image.png">
 
 *** 
 
