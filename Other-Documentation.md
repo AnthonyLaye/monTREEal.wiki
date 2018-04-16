@@ -33,7 +33,7 @@ Below are the hours that each of us put into this project, separated by each del
 | **Iliana Katinakis** |       6       |       19      |      20       |      13       |      12       |      21       |
 | **Anthony Laye**     |       6       |      15.5     |      19       |      15       |      12       |      40       |
 | **Wenzong Xia**      |       6       |       14      |      18       |      16       |      18       |      39       |
-|Total per Deliverable |      30       |     81.5      |      96       |      77       |      69       |      157       |
+|_**Total per Deliverable**_ | _**30**_  | _**81.5**_   |  _**96**_   | **_77_** |   _**69**_  |   _**157**_ |
 ***
 
 # Documentation for Previous Deliverables
