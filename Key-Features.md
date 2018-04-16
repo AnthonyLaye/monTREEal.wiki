@@ -6,7 +6,9 @@
 
 * #### _List All Trees_
 
-     This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, location and health status. This excludes all trees that have already been cut down.
+     This feature allows the user to get a list of all of the planted trees in the data base. The list includes the trees' ids, their species, height, diameter, municipality, location and health status. This excludes all trees that have already been cut down. This feature has only been implemented on the Web frontend, as it will usually scientists that would need any additional data regarding each of the trees. 
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA834L24W/image.png">
 
 ***
 
@@ -14,7 +16,7 @@
 
 * #### _Planting a Tree_
 
-     Planting a tree is a vital feature in the MonTREEal app. Since scientists are often on the move, however, we decided to implement planting a tree on only the Android application. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user has tapped on the map.
+     Planting a tree is a vital feature in the MonTREEal app. Since scientists are often on the move, however, we decided to implement planting a tree on only the Android application. A user can specify that a tree has been planted at a given location. In order to do this, the tree species, municipality, and the tree owner's name must be specified. The longitude and latitude are calculated automatically based on where the user has tapped on the map. A screenshot of this feature can be seen on the [Extra Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Extra-Features) page, under the Google Maps API section.
 
 ***
 
@@ -38,6 +40,19 @@
 
 	A tree can only be marked down after a scientist has inspected a tree that is marked for cut down, and that this scientist deems that cutting down the tree is the correct decision. Thus, a tree that is simply healthy or marked as diseased cannot be cut down before being marked for cut down. As a scientist cannot physically cut down a tree themselves, they will send a note to the municipality in charge to send the right people to do the job. 
 
+These four features are available only to scientists, and only through surveys. This is because we make the assumption that all trees are healthy when they are planted, and can only become diseased or need to be cut down after they have been planted. A screenshot depicting the possible tree status changes can be seen below, in the Surveys section.
+
+***
+
+### **Surveys**
+
+* #### _Adding a Survey_
+
+    TreePLE allows scientists to conduct surveys on existing trees. On the main dashboard page, authorized users can modify the height, diameter and status of a tree. The method automatically creates a survey with the current date's timestamp. In the future, scientists will be able to view all surveys for particular trees. 
+    As explained earlier, this feature allows scientists to mark trees as: *Healthy*, *Diseased*, *MarkedForCutDown* and *CutDown*.
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA7AD3Q21/image.png">
+
 ***
 
 ### **Forecasting**
@@ -46,17 +61,25 @@ In order to portray and project changes in the environment into the future, the 
 
 For more depth and insight on these calculations, please refer to the [References](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/References) page for the studies and sources that have been used to calculate the sustainability attributes described below.
 
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA835BF54/image.png">
+
 * #### _Calculate Biodiversity Index_
 
      The biodiversity index takes the number of different tree species found in a specified circular area and divides it by the total number of trees within this area. The result of this calculation is the Biodiversity Index, and is outputted as a decimal value between 0 and 1. The diversity in species increases as the variety in tree species grows. Thus, a greater biodiversity index indicates that there is greater species diversity, a desired trait for our society.
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA76BFL90/image.png">
 
 * #### _Calculate Carbon Sequestration_ 
 
      Another feature of this system  is the calculation of how much Carbon Dioxide (C02) is absorbed by the trees in a selected area. This quantity depends on the diameter, the height and the density measurements that are specific to each tree species. The data containing all the possible tree species that can grow in Canada is stored in the system. Each tree species has a density which has been averaged based on data collected from scientific studies on similar types of trees over the last few years. For more depth, please refer to references [1] and [2].
 
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA836URJA/image.png">
+
 * #### _Monthly Quantity of Water Needed by Trees to Grow_
 
      Similar to the previous sustainability attributes, this feature collects all of the trees located in an area specified by the user. Then, the system calculates the amount of water the trees in this area require monthly to grow healthily. By knowing that depending on the diameter of the trees, the amount of water needed will grow linearly. For more depth, please refer to reference [3].
+
+<img src="https://files.slack.com/files-pri/T934JLLTD-FA837BSB0/image.png">
 
 * #### _Adding Trees to Forecast_
 
@@ -69,17 +92,9 @@ For more depth and insight on these calculations, please refer to the [Reference
 
      Just as in adding trees to a forecast, the existing trees are in a list where trees can be removed. Once the desired amount of trees have been added or removed, the sustainability attributes can be calculated to include these changes. Once again, removing trees from a forecast would not affect the actual tree list in the application.
 
-It is important to note that trees can be added and removed within the same forecast, and the sustainability attributes will be calculated accordingly. The two features were separated merely for clarity of the documentation.
+It is important to note that trees can be added and removed within the same forecast, and the sustainability attributes will be calculated accordingly. The two features were separated merely for clarity of the documentation. The features adding and removing a tree from forecast can be seen in the screenshots above.
 
 ***
 
-### **Surveys**
 
-* #### _Adding a Survey_
-
-    TreePLE allows scientists to conduct surveys on existing trees. On the main dashboard page, authorized users can modify the height, diameter and status of a tree. The method automatically creates a survey with the current date's timestamp. In the future, scientists will be able to view all surveys for particular trees. 
-    As explained earlier, this feature allows scientists to mark trees as: *Healthy*, *Diseased*, *MarkedForCutDown* and *CutDown*.
-
-
-***
 
