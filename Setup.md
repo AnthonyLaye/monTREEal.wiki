@@ -15,9 +15,9 @@
 3. Plug in real android device to computer
 4. Run application onto device
 
-   ** **OR** **
+   ** **_OR_** **
 
-  Download *app-debug.apk* file from *Android APK* github folder and open the file on Android device to install
+  Download *app-debug.apk* file from *Android APK* GitHub folder and open the file on an Android device to install
 
 ***
 
