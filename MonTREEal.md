@@ -14,9 +14,9 @@ Our MonTREEal has two frontends: Web and Android, and each of these is targeted 
 #### Web
 The Web frontend, on the other hand, has been designed for the scientific community. More features are available on the Web frontend and, because of this, we have created a login to ensure that only members who know what they are doing can tamper with the system. Thus, after registering and subsequently logging in, a scientist can do any number of things. Among these, they can list all of the trees in the system. The key feature on the Web frontend, however, is the forecasting. They must first obtain a list all of the trees within a circular area around a specified location. This can be done by inputting the desired location (i.e. longitude and latitude), as well as the radial distance in km. By obtaining this list, scientists can calculate three sustainability attributes of this area: the biodiversity index, the carbon sequestrations, as well as the monthly amount of water that is necessary for the trees in this area to grow healthily. Scientists can also add or remove trees from the forecast to see how these changes will impact these sustainability attributes, and thus, the state of the ecosystem in which they are found. Lastly, the Web frontend also has a Google Maps API indicating where all of the trees in the database are, visually. 
 
-Each of these features are described in further detail in the [Key Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Key-Features) and [Extra Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Extra-Features) wiki pages.
+Each of these features are described in further detail in the Key Features and Extra Features wiki pages.
 
-While these are only some features, many more can be added in future iterations of the project, and can allow for a multitude of users and disciplines to work together and see their affect on the environment we live in. Some of these are described in the [Other Features](https://github.mcgill.ca/ECSE321-2018-Winter/Project-14/wiki/Other-Features) page.
+While these are only some features, many more can be added in future iterations of the project, and can allow for a multitude of users and disciplines to work together and see their affect on the environment we live in. Some of these are described in the Other Features page.
 
 ***
 

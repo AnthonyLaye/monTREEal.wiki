@@ -1,5 +1,5 @@
 * [Home](https://github.com/AnthonyLaye/monTREEal/wiki)
-* [Project Description](https://github.com/AnthonyLaye/wiki/monTREEal)
+* [Project Description](https://github.com/AnthonyLaye/monTREEal/wiki/MonTREEal)
 * [Features](https://github.com/AnthonyLaye/monTREEal/wiki/Features)
      * [Key Features](https://github.com/AnthonyLaye/monTREEal/wiki/Key-Features)
      * [Extra Features](https://github.com/AnthonyLaye/monTREEal/wiki/Extra-Features)
